@@ -1,0 +1,105 @@
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f9;
+      color: #222222;
+      margin: 0;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .article-card {
+      background-color: #ffffff;
+      max-width: 750px;
+      width: 100%;
+      padding: 40px 50px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 2rem;
+      color: #1f4e8c;
+      text-align: center;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.35);
+      margin-bottom: 30px;
+    }
+
+    p {
+      font-size: 1.05rem;
+      line-height: 1.75;
+      font-weight: 600;
+      text-align: left;
+      margin-bottom: 24px;
+    }
+
+    /* First letter styling */
+    p::first-letter {
+      font-size: 2.2rem;
+      font-weight: bold;
+      margin-right: 4px;
+      line-height: 1;
+    }
+
+    .para-1::first-letter {
+      color: #d62828;
+    }
+
+    .para-2::first-letter {
+      color: #3a0ca3;
+    }
+
+    /* First line styling */
+    p::first-line {
+      font-style: italic;
+      color: #8338ec;
+    }
+
+    /* Link container */
+    .links {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 30px;
+      margin-bottom: 35px;
+    }
+
+    /* Link base & pseudo-classes (LVHF order) */
+    a {
+      display: inline-block;
+      padding: 8px 20px;
+      border: 1.5px solid #222222;
+      border-radius: 25px;
+      font-style: italic;
+      font-weight: bold;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    a:link {
+      color: blue;
+    }
+
+    a:visited {
+      color: purple;
+    }
+
+    a:hover {
+      color: orange;
+      text-decoration: underline;
+      border-color: orange;
+    }
+
+    a:focus {
+      outline: 3px solid #ffd166;
+      background-color: #fff3cd;
+    }
+
+    footer {
+      text-align: center;
+      font-style: italic;
+      font-size: 1rem;
+      color: #666666;
+      margin-top: 20px;
+    }
